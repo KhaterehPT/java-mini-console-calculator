@@ -1,4 +1,4 @@
-package org.example;
+package org.Calculator;
 
 class SimpleCalculator {
     public static double calculate(double a, double b, char operator)

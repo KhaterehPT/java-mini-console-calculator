@@ -1,4 +1,4 @@
-package org.example;
+package org.Calculator;
 
 class InvalidOperationException extends Exception {
     public InvalidOperationException(String message) {
